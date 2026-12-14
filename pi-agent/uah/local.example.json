@@ -1,0 +1,10 @@
+{
+  "provider": "local",
+  "alias": "example-only",
+  "version": "unselected",
+  "context": 2048,
+  "output": 256,
+  "timeout_seconds": 30,
+  "concurrency": 1,
+  "capability": "explain"
+}

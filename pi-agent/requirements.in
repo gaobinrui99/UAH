@@ -1,0 +1,7 @@
+pydantic>=2.10,<3
+httpx>=0.28,<1
+openai>=3,<4
+pyserial==3.5
+pip
+setuptools
+wheel
